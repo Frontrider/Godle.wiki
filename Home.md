@@ -30,7 +30,9 @@ configure<GodleExtension>{
 }
 
 ```
+`createBlankProject` will not erase any existing project files.
 
+Godle will also generate a set of shell/batch scripts to launch the game and the editor without having to run gradle by hand, can be used to set shortcuts.
 
 # Default Tasks
 
