@@ -43,9 +43,9 @@ Downloading Godot is a base feature of the plugin, and is a convention to guaran
 Godle provides a number of tasks to work with.
 
 - `cleanGodotAddons`: cleans the addon folder, so godle can download it again.
-- `godleAddons`: installs the currently configured addons
+- `installGodleAddons`: installs the currently configured addons
 - `godotDownload`: downloads the currently configured version of Godot.
-- `godotEditor`: runs the editor in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
+- `godotRunEditor`: runs the editor in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
 - `godotVersion`: prints the current Godot version.
 - `godotRunGame`: runs the game in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
 - `godleGenerateBindings`: Will produce native bindings for the currently downloaded version of godot. This can be used to set up bindings generation for that version of Godot.
