@@ -34,6 +34,10 @@ configure<GodleExtension>{
 
 Godle will also generate a set of shell/batch scripts to launch the game and the editor without having to run gradle by hand, can be used to set shortcuts.
 
+# Godot installation
+
+Downloading Godot is a base feature of the plugin, and is a convention to guarantee that every project you make is consistent with its own configuration. Bringing your own local binary is not supported by the plugin itself, but nothing should stop you from stepping out of this convention and opening the project with that.
+
 # Default Tasks
 
 Godle provides a number of tasks to work with.
