@@ -10,31 +10,6 @@ godle{
 }
 //configure by class
 configure<GodleExtension>{
-    addons {
-        //add a gitignore file into the addons folder, so it won't be committed into the repository.
-        enableAddonsGitignore = true
-        
-        //when true, the addons folder will be cleaned.
-        clearAddonsBeforeInstall.set(true)
-        
-        install {
-            //downloaded from the asset store
-            byId("Metadata Inspector", 637)
-            //downloaded from an url to a zip file
-            byURL("https://github.com/Frontrider/Godot-Scene-Browser/archive/refs/heads/master.zip") {
-                //zip files from git repos have a special structure that is handled by the plugin.
-                //It will only copy whatever is inside the addons folder of the repository.
-                isGitLike = true
-                //a full copyspec is available for anything that needs more than that.
-                copySpec
-            }
-
-            //godle comes with an optional godot addon that can be enabled. 
-            //https://github.com/Frontrider/Godle-Godot-Addon/
-            godleAddon()
-        }
-    }
-
     //creates a blank project in the godotRoot folder.
     createBlankProject = true
     //configure the godot version of your choice.
@@ -55,3 +30,23 @@ configure<GodleExtension>{
 }
 
 ```
+
+
+# Default Tasks
+
+Godle provides a number of tasks to work with.
+
+- `cleanGodotAddons`: cleans the addon folder, so godle can download it again.
+- `godleAddons`: installs the currently configured addons
+- `godotDownload`: downloads the currently configured version of Godot.
+- `godotEditor`: runs the editor in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
+- `godotVersion`: prints the current Godot version.
+- `godotRunGame`: runs the game in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
+
+Godle can produce gdnative/gdextension bindings for the currently downloaded godot version.
+
+On Godot 3, use the `godotGenerateBindingJson` task to produce the json under `build/generated/godot/api.json`.
+
+On Godot 4, use the `godotGenerateBindingJson` task to produce the json under `build/generated/godot/extension_api.json`, or the `godotGenerateGDExtensionInterface` to create godot's header file under `build/generated/godot/gdnative_interface.h`
+
+This can be used to organize binding generation for that version of Godot.
