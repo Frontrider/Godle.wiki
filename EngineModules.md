@@ -46,4 +46,18 @@ configure<GodleExtension> {
 }
 ```
 
+# Local binary
+
+Godle can support a local binary for cases when it is used to test a fresh build.
+
+```kotlin
+configure<GodleExtension> {
+version = local("path to binary",MajorVersion)
+asLocal("path to binary",MajorVersion)
+}
+```
+
 # Custom builds
+
+See:
+https://github.com/Frontrider/Godle/wiki/Godot-Version-Support
