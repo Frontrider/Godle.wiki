@@ -48,11 +48,5 @@ Godle provides a number of tasks to work with.
 - `godotEditor`: runs the editor in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
 - `godotVersion`: prints the current Godot version.
 - `godotRunGame`: runs the game in the `godotRoot` folder (configured on the extension). It will open any projects in that folder.
+- `godleGenerateBindings: Will produce native bindings for the currently downloaded version of godot. This can be used to set up bindings generation for that version of Godot.
 
-Godle can produce gdnative/gdextension bindings for the currently downloaded godot version.
-
-On Godot 3, use the `godotGenerateBindingJson` task to produce the json under `build/generated/godot/api.json`.
-
-On Godot 4, use the `godotGenerateBindingJson` task to produce the json under `build/generated/godot/extension_api.json`, or the `godotGenerateGDExtensionInterface` to create godot's header file under `build/generated/godot/gdnative_interface.h`
-
-This can be used to organize binding generation for that version of Godot.
